@@ -1,5 +1,6 @@
 const {Sequelize, DataTypes} = require('sequelize');
-const sequelize = require('../databaseConnectionSequelize');
+const databaseConnectionString = require('/databaseConnectionSequelize');
+const sequelize = new Sequelize(databaseConnectionString);
 
 const userModel = sequelize.define('web_user',
     {web_user_id: {type: Sequelize.INTEGER, autoIncrement: true,
